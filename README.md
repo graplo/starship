@@ -4,6 +4,11 @@
 
 ![Screenshot](screenshot.png)
 
+## Requirements
+- [Starship](https://starship.rs) installed
+- A [Nerd Font](https://www.nerdfonts.com/) configured in your terminal
+
+
 ## Install
 
 ### Manual
